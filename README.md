@@ -1,6 +1,6 @@
 # Hi 👋, I'm Yash Chaure
 
-### MERN Stack Developer | JavaScript Enthusiast | Mechanical Engineer Transitioning into Software Development
+### MERN Stack Developer | JavaScript Enthusiast 
 
 I am a passionate Full Stack Developer focused on building scalable web applications using the MERN Stack. I enjoy solving real-world problems, learning modern web technologies, and continuously improving my development skills.
 
