@@ -2,7 +2,7 @@
 
 ### MERN Stack Developer | JavaScript Enthusiast 
 
-I am a passionate Full Stack Developer focused on building scalable web applications using the MERN Stack. I enjoy solving real-world problems, learning modern web technologies, and continuously improving my development skills.
+Full Stack MERN Developer with experience building responsive web applications using React, Node.js, Express, and MongoDB. Passionate about solving real-world problems, learning scalable backend development, and building production-ready applications.
 
 ---
 
